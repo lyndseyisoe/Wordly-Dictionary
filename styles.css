@@ -1,0 +1,104 @@
+body{  
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to right,#d946ef,#9333ea);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin: 0;
+    height: 50vh;
+}
+
+
+h1{
+
+    font-style: italic;
+    font-size: xx-large;
+    font-weight: 100;
+}
+
+h2{
+    margin-top: 10px;
+}
+
+p{
+    margin: 8px;
+}
+
+li{
+    margin-bottom: 5px;
+}
+
+
+#container{
+    margin-top: 50px;
+}
+
+#searchForm{
+    border: none;
+    border-radius: 10px 20px;
+    display: flex;
+    gap: 30px;
+    color: white;
+}
+
+input:hover{
+    background-color:grey;
+}
+
+    button{
+    padding: 10px 15px;
+    border: none;
+    border-radius:20px;
+    cursor: pointer;
+    border-style: ridge;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color:burlywood;
+}
+
+#result{
+    margin-top: 20px;
+}
+
+#playAudio {
+    margin-top: 10px;
+    background: #38a169;
+}
+
+#playAudio:hover{
+    background: #2f855a;
+}
+
+ul{
+    list-style: none;
+    padding: 0;
+}
+
+.dark {
+  background: linear-gradient(to right, #1e293b, #0f172a);
+  color: white;
+}
+
+
+
+.dark input {
+    background: #334155;
+    color: white;
+    border: none;
+}
+
+.dark button {
+    opacity: 0.9;
+}
+
+.saved-word {
+  cursor: pointer;
+}
+
+.saved-word:hover {
+  color: #9333ea;
+  text-decoration: underline;
+}
